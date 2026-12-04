@@ -1,0 +1,30 @@
+{
+  "slug": "RyllNardzewski",
+  "issue": "TuriMath/ryll-nardzewski-theorem#1",
+  "tier": 3,
+  "source": "Wikipedia, \"Ryll-Nardzewski fixed-point theorem\" (read 2026-12-04); C. Ryll-Nardzewski, Proc. Fifth Berkeley Sympos. (1967) 55-61; proof after I. Namioka and E. Asplund, Bull. AMS 73 (1967) 443-445",
+  "statement_provenance": "blind-double",
+  "verdict": "proved",
+  "attempts": {"formalize_rounds": 1, "equiv": 1, "prove": 2},
+  "mathlib_lemmas": [
+    "Convex.toWeakSpace_closure",
+    "banach_steinhaus",
+    "NormedSpace.inclusionInDoubleDualLi",
+    "geometric_hahn_banach_closed_point",
+    "SeparatingDual.eq_zero_of_forall_dual_eq_zero",
+    "zorn_superset_nonempty",
+    "nonempty_interior_of_iUnion_of_closed",
+    "IsCompact.nonempty_iInter_of_directed_nonempty_isCompact_isClosed",
+    "IsCompact.inter_iInter_nonempty",
+    "IsCompact.exists_isMaxOn",
+    "TopologicalSpace.IsSeparable.span",
+    "mem_convexJoin",
+    "segment_eq_image",
+    "Convex.sum_mem",
+    "tendsto_one_div_add_atTop_nhds_zero_nat"
+  ],
+  "calibration": false,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "notes": "No Krein-Milman or Namioka joint-continuity theorem needed. The Namioka-Asplund dentability lemma (small_slice) is proved by Zorn (a minimal weakly closed set on which every functional attains its sup over closure(conv A)) plus Baire on that compact set plus Hahn-Banach and a convex-join estimate. Affine isometries are made weakly continuous via Mazur on sublevel sets. The finite case uses a Cesaro-mean fixed point of the average map; the full case uses the finite intersection property. The semigroup-closure hypothesis is not needed: the proof works with words in the maps. Proof.lean is about 640 lines. Turn 1 of prove was only an assessment; turn 2 found this route."
+}
