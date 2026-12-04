@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+80ef231c86d31c7654317f194c98bfd60fbbb23145f825e79665bf84d0100958  Theorems/RyllNardzewski/A.lean
+750418c713888477c0e3c034be09e873c263a7b681647941646384a1d5659065  Theorems/RyllNardzewski/B.lean
+b3fa78015c7c0bb0b891e05ff101bff3fb1ca3b26ee856ef39b98c0d281b0737  Theorems/RyllNardzewski/Equiv.lean
