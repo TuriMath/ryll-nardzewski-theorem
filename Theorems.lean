@@ -2,3 +2,4 @@
 import Theorems.RyllNardzewski.A
 import Theorems.RyllNardzewski.B
 import Theorems.RyllNardzewski.Equiv
+import Theorems.RyllNardzewski.Proof
